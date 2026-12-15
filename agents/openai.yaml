@@ -1,0 +1,13 @@
+interface:
+  display_name: 官渡之战制作
+  short_description: 复用官渡之战全篇口播、纸艺分镜、字体视觉与审片交付流程
+  default_prompt: 使用 $produce-guandu-episodes 按已批准的导演稿和阶段验收规则继续制作。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
