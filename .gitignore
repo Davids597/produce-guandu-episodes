@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+.env
+.env.*
+node_modules/
+__pycache__/
+renders/
+render-cache/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.ttf
+*.otf
